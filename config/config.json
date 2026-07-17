@@ -1,0 +1,6 @@
+{
+    "database":"data/bit.db",
+    "check_every_minutes":15,
+    "download_last_posts":100,
+    "log_level":"INFO"
+}

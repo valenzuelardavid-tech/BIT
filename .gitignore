@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Base de datos
+data/*.db
+
+# Logs
+logs/*.log
+
+# Entorno virtual
+.venv/
+venv/
+
+# Visual Studio Code
+.vscode/
+
+# Archivos temporales
+*.tmp
+*.bak
+
+# ZIPs
+*.zip
