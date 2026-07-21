@@ -1,6 +1,6 @@
 "use strict";this.default_gsi=this.default_gsi||{};(function(_){var window=this;
 try{
-_._F_toggles_initialize=function(a){(typeof globalThis!=="undefined"?globalThis:typeof self!=="undefined"?self:this)._F_toggles_default_gsi=a||[]};(0,_._F_toggles_initialize)([0x0, 0x13600410, 0x43, ]);
+_._F_toggles_initialize=function(a){(typeof globalThis!=="undefined"?globalThis:typeof self!=="undefined"?self:this)._F_toggles_default_gsi=a||[]};(0,_._F_toggles_initialize)([0x0, 0x12600410, 0x42, ]);
 var ba,ca,da,t,ea,la,ma,oa;_.aa=typeof Object.create=="function"?Object.create:function(a){var b=function(){};b.prototype=a;return new b};ba=typeof Object.defineProperties=="function"?Object.defineProperty:function(a,b,c){if(a==Array.prototype||a==Object.prototype)return a;a[b]=c.value;return a};
 ca=function(a){a=["object"==typeof globalThis&&globalThis,a,"object"==typeof window&&window,"object"==typeof self&&self,"object"==typeof global&&global];for(var b=0;b<a.length;++b){var c=a[b];if(c&&c.Math==Math)return c}throw Error("a");};da=ca(this);t=function(a,b){if(b)a:{var c=da;a=a.split(".");for(var d=0;d<a.length-1;d++){var e=a[d];if(!(e in c))break a;c=c[e]}a=a[a.length-1];d=c[a];b=b(d);b!=d&&b!=null&&ba(c,a,{configurable:!0,writable:!0,value:b})}};
 if(typeof Object.setPrototypeOf=="function")ea=Object.setPrototypeOf;else{var fa;a:{var ha={a:!0},ia={};try{ia.__proto__=ha;fa=ia.a;break a}catch(a){}fa=!1}ea=fa?function(a,b){a.__proto__=b;if(a.__proto__!==b)throw new TypeError("b`"+a);return a}:null}_.ja=ea;la=function(a){var b=0;return function(){return b<a.length?{done:!1,value:a[b++]}:{done:!0}}};
@@ -140,10 +140,8 @@ _.P("disable_fedcm_opt_out");
 _.P("enable_browsing_session_id");
 _.P("enable_gis_oauth_button_flow_popup");
 _.P("enable_gis_oauth_button_flow_redirect");
-_.P("enable_help_center_url");
 _.P("enable_intermediate_iframe");
 _.P("enable_itp_support_in_oauth");
-_.P("enable_large_popup_height_control");
 _.pf("enable_itp_optimization",24);
 _.P("enable_transform_flow_for_authz");
 }catch(e){_._DumpException(e)}

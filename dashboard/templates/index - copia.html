@@ -1,0 +1,72 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+<div class="row mb-4">
+    <div class="col-md-3">
+        <div class="card text-bg-primary">
+            <div class="card-body">
+                <h5 class="card-title">Publicaciones</h5>
+                <h2>{{ stats.total_posts }}</h2>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-md-3">
+        <div class="card text-bg-success">
+            <div class="card-body">
+                <h5 class="card-title">Inversores</h5>
+                <h2>{{ stats.total_investors }}</h2>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-md-6 text-end">
+        <a href="{{ url_for('sync') }}" class="btn btn-dark btn-lg">
+            Sincronizar ahora
+        </a>
+    </div>
+</div>
+
+<form method="get" class="mb-4">
+    <div class="input-group">
+        <input type="text" name="search" class="form-control"
+               placeholder="Buscar publicaciones..."
+               value="{{ search }}">
+        <button class="btn btn-outline-secondary" type="submit">
+            Buscar
+        </button>
+    </div>
+</form>
+
+<div class="card">
+    <div class="card-header">
+        <h5 class="mb-0">Publicaciones de Michael Burry</h5>
+    </div>
+
+    <div class="card-body">
+        {% for post in posts %}
+        <div class="post-card mb-3 p-3 border rounded">
+
+            <div class="d-flex justify-content-between mb-2">
+                <strong>{{ post.investor_name }}</strong>
+                <small class="text-muted">{{ post.posted_at }}</small>
+            </div>
+
+            <p>{{ post.text }}</p>
+
+            <a href="{{ post.url }}" target="_blank"
+               class="btn btn-sm btn-outline-primary">
+                Ver en X
+            </a>
+
+        </div>
+        {% else %}
+        <p class="text-center text-muted">
+            No hay publicaciones disponibles.
+        </p>
+        {% endfor %}
+    </div>
+</div>
+
+{% endblock %}

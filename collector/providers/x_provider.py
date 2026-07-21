@@ -158,13 +158,21 @@ class XProvider(BaseProvider):
 
                     post_id = href.split("/status/")[-1]
 
-                    time_element = article.locator("time")
-
+                    # Obtener fecha real de publicación
                     posted_at = ""
 
-                    if time_element.count() > 0:
+                    try:
+                        time_element = article.locator("time")
 
-                        posted_at = time_element.first.get_attribute("datetime") or ""
+                        if time_element.count() > 0:
+                            posted_at = time_element.first.get_attribute("datetime") or ""
+
+                            # Verificar que la fecha tenga formato válido
+                            if "T" not in posted_at:
+                                posted_at = ""
+
+                    except Exception:
+                       posted_at = ""
 
                     post = Post(
 
